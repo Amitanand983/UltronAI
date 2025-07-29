@@ -312,5 +312,4 @@ For support, questions, or feature requests:
 
 ---
 
-**Created with ❤️ by Amit Anand**  
-GitHub: [@amitanand983](https://github.com/amitanand983) 
+**Created with ❤️ by [Amit Anand](https://github.com/amitanand983)**  
