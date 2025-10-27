@@ -6,7 +6,7 @@
 
 ## 🚀 Overview
 
-UltronAI is a sophisticated **General-Purpose Artificial General Intelligence (AGI) system** that leverages multiple specialized AI agents to execute complex tasks intelligently. Built with a modular, state-driven architecture, it can handle diverse tasks ranging from system health checks to portfolio creation, web development, data analysis, and more.
+UltronAI is a sophisticated **General-Purpose Artificial General Intelligence (AGI) system** that leverages multiple specialized AI agents to execute complex tasks intelligently. Built with a modular, state-driven architecture, it can handle diverse tasks ranging from system health checks to portfolio creation, web development, data analysis, and more .
 
 ### Key Features
 
